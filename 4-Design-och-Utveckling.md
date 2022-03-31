@@ -21,10 +21,10 @@ Ansvarsfördelning skall/bör utnyttja strukturen i den valda arkitekturen men o
 ![Ansvarsfördelning 2](https://github.com/Raminking01/RantaPaRanta/blob/main/Wiki-files/Ansvar2.png)
 ### Fil-beroenden
 Filer (och paket) för kod är i anologi med arkitekturen (ger spårbarhet).
-
+![Ansvarsfördelning 2](https://github.com/Raminking01/RantaPaRanta/blob/main/Wiki-files/Design1.png)
 
 ### Filkataloger för kod
-
+![Ansvarsfördelning 2](https://github.com/Raminking01/RantaPaRanta/blob/main/Wiki-files/Kataloger-filer.png)
 ## Implementation i driftmiljö
 
 ## Driftanvisningar
