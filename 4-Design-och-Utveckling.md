@@ -15,8 +15,13 @@ Här beskrivs kod och kodmoduler, förslag på ansvarsområden för utvecklare, 
 Innan design av källkoden börjar så är det bra att fundera på hur ansvars- och arbetsfördelning mellan de olika utvecklarna kan se ut. Önskan är att ha separerade kod-moduler (liten koppling mellan moduler och hög inkapsling) som kan utvecklas och testas var för sig.
 
 Ansvarsfördelning skall/bör utnyttja strukturen i den valda arkitekturen men också **passa för en kommande design av koden**.
+
+![Ansvarsfördelning 1](https://github.com/Raminking01/RantaPaRanta/blob/main/Wiki-files/Ansvar1.png)
+
+![Ansvarsfördelning 1](https://github.com/Raminking01/RantaPaRanta/blob/main/Wiki-files/Ansvar1.png)
 ### Fil-beroenden
 Filer (och paket) för kod är i anologi med arkitekturen (ger spårbarhet).
+
 
 ### Filkataloger för kod
 
