@@ -6,7 +6,7 @@ Här beskrivs systemkraven. En mer noggrann beskrivning finns i ett Krav-dokumen
 
 ### Användningsfallsmodell (funktionella krav)
 
-![UseCasemodel](https://github.com/Raminking01/RantaPaRanta/blob/main/Wiki-files/Use%20Case%20Model%20-%20D%C3%B6rrdisplay.png)
+![UseCasemodel](https://github.com/Raminking01/RantaPaRanta/blob/main/Wiki-files/UseCases.png)
 
 ### Icke funktionella krav
 
