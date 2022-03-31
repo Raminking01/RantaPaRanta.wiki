@@ -7,4 +7,4 @@ Här beskrivs kod och kodmoduler, förslag på ansvarsområden för utvecklare, 
 - Koden kommenteras enligt följande ..
 - namngivning av variabler, konstanter, funktioner mm enligt ..
 - filer och filnamn namnges enligt följande ..
-- test av kod och system enligt följande [se Test] (https://github.com/Raminking01/RantaPaRanta/wiki/5-Test)
+- test av kod och system enligt följande, [se Test](https://github.com/Raminking01/RantaPaRanta/wiki/5-Test)
